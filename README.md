@@ -4,6 +4,8 @@
 
 ## التحميل والتثبيت (الإصدار المعتمد)
 
+👉 **[اضغط هنا لتحميل برنامج التثبيت المباشر (SchoolSystem_Setup.exe)](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.1/SchoolSystem_Setup.exe)**
+
 - **ملف التثبيت الرسمي:** `SchoolSystem_Setup.exe`
 - **الإصدار:** `v1.0.1`
 - **الحجم:** `113.2 MB` (`118,715,455` بايت)
@@ -26,6 +28,8 @@
 A desktop application for managing school data, designed with full support for Arabic, Kurdish, and English and compatibility across Windows systems.
 
 ## Download & Installation (Verified Release)
+
+👉 **[Click here to download SchoolSystem_Setup.exe directly](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.1/SchoolSystem_Setup.exe)**
 
 - **Official Installer:** `SchoolSystem_Setup.exe`
 - **Version:** `v1.0.1`
