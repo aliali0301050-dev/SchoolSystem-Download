@@ -7,10 +7,10 @@
 👉 **[اضغط هنا لتحميل برنامج التثبيت المباشر (SchoolSystem_Setup.exe)](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.1/SchoolSystem_Setup.exe)**
 
 - **ملف التثبيت الرسمي:** `SchoolSystem_Setup.exe`
-- **الإصدار:** `v1.0.1`
-- **الحجم:** `113.6 MB` (`119,110,395` بايت)
+- **الإصدار:** `v1.0.2`
+- **الحجم:** `113.6 MB` (`119,143,573` بايت)
 - **بصمة التحقق (SHA-256):**
-  `F0AD0671A1DA0AD39FF317EE9E1A8A244D00F5D3915919212161B6F6E5A7BE0B`
+  `6D3760C51021794B3B81A9E153EFC928815B6ABA6C57B19AFB49EAC3C9165424`
 
 ## المميزات والوظائف الرئيسية
 
@@ -32,10 +32,10 @@ A desktop application for managing school data, designed with full support for A
 👉 **[Click here to download SchoolSystem_Setup.exe directly](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.1/SchoolSystem_Setup.exe)**
 
 - **Official Installer:** `SchoolSystem_Setup.exe`
-- **Version:** `v1.0.1`
-- **Size:** `113.6 MB` (`119,110,395` bytes)
+- **Version:** `v1.0.2`
+- **Size:** `113.6 MB` (`119,143,573` bytes)
 - **SHA-256 Checksum:**
-  `F0AD0671A1DA0AD39FF317EE9E1A8A244D00F5D3915919212161B6F6E5A7BE0B`
+  `6D3760C51021794B3B81A9E153EFC928815B6ABA6C57B19AFB49EAC3C9165424`
 
 ## Key Features
 
