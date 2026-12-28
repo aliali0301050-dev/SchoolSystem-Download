@@ -8,9 +8,9 @@
 
 - **ملف التثبيت الرسمي:** `SchoolSystem_Setup.exe`
 - **الإصدار:** `v1.0.1`
-- **الحجم:** `113.6 MB` (`119,083,865` بايت)
+- **الحجم:** `113.6 MB` (`119,110,395` بايت)
 - **بصمة التحقق (SHA-256):**
-  `E8F2388343359EE0C75DB577EC51B7C2E71720585BB9F59904818AF88AE4F061`
+  `F0AD0671A1DA0AD39FF317EE9E1A8A244D00F5D3915919212161B6F6E5A7BE0B`
 
 ## المميزات والوظائف الرئيسية
 
@@ -33,9 +33,9 @@ A desktop application for managing school data, designed with full support for A
 
 - **Official Installer:** `SchoolSystem_Setup.exe`
 - **Version:** `v1.0.1`
-- **Size:** `113.6 MB` (`119,083,865` bytes)
+- **Size:** `113.6 MB` (`119,110,395` bytes)
 - **SHA-256 Checksum:**
-  `E8F2388343359EE0C75DB577EC51B7C2E71720585BB9F59904818AF88AE4F061`
+  `F0AD0671A1DA0AD39FF317EE9E1A8A244D00F5D3915919212161B6F6E5A7BE0B`
 
 ## Key Features
 
