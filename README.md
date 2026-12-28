@@ -1,16 +1,16 @@
-# SchoolSystem (نظام المدرسة) — v1.0.1
+﻿# SchoolSystem (نظام المدرسة) — v1.0.4
 
 تطبيق مكتبي لإدارة بيانات المدرسة، مصمم بواجهة عربية سهلة وواضحة مع دعم كامل للغات (العربية، الكردية، الإنجليزية) وتوافق تام مع أنظمة Windows المختلفة.
 
 ## التحميل والتثبيت (الإصدار المعتمد)
 
-👉 **[اضغط هنا لتحميل برنامج التثبيت المباشر (SchoolSystem_Setup.exe)](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.1/SchoolSystem_Setup.exe)**
+👉 **[اضغط هنا لتحميل برنامج التثبيت المباشر (SchoolSystem_Setup.exe)](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.4/SchoolSystem_Setup.exe)**
 
 - **ملف التثبيت الرسمي:** `SchoolSystem_Setup.exe`
-- **الإصدار:** `v1.0.3`
-- **الحجم:** `113.6 MB` (`119,134,281` بايت)
+- **الإصدار:** `v1.0.4`
+- **الحجم:** `113.6 MB` (`119,145,663` بايت)
 - **بصمة التحقق (SHA-256):**
-  `0844D8C2C7D08CCA63334DF644BD75CF354A43FDD6EC26AFD389256801F2F9A1`
+  `ED0DA33EF1BE4619697CC1BAF9A7B418D62FF23C43553399526A9BFCDD0B5A5A`
 
 ## المميزات والوظائف الرئيسية
 
@@ -23,19 +23,19 @@
 
 ---
 
-# SchoolSystem — v1.0.1
+# SchoolSystem — v1.0.4
 
 A desktop application for managing school data, designed with full support for Arabic, Kurdish, and English and compatibility across Windows systems.
 
 ## Download & Installation (Verified Release)
 
-👉 **[Click here to download SchoolSystem_Setup.exe directly](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.1/SchoolSystem_Setup.exe)**
+👉 **[Click here to download SchoolSystem_Setup.exe directly](https://github.com/aliali0301050-dev/SchoolSystem-Download/releases/download/v1.0.4/SchoolSystem_Setup.exe)**
 
 - **Official Installer:** `SchoolSystem_Setup.exe`
-- **Version:** `v1.0.3`
-- **Size:** `113.6 MB` (`119,134,281` bytes)
+- **Version:** `v1.0.4`
+- **Size:** `113.6 MB` (`119,145,663` bytes)
 - **SHA-256 Checksum:**
-  `0844D8C2C7D08CCA63334DF644BD75CF354A43FDD6EC26AFD389256801F2F9A1`
+  `ED0DA33EF1BE4619697CC1BAF9A7B418D62FF23C43553399526A9BFCDD0B5A5A`
 
 ## Key Features
 
